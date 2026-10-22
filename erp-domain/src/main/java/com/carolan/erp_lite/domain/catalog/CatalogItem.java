@@ -30,7 +30,7 @@ public class CatalogItem extends Entity<String> {
 
         super(id);
 
-        if (code == null || code.isEmpty()) {
+        if (code == null || code.isBlank()) {
             throw new IllegalArgumentException("Code cannot be null or empty");
         }
 
